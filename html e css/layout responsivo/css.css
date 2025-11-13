@@ -1,0 +1,40 @@
+:root {
+    --base-clr: rgb(35, 78, 119);
+    --hover-clr: black;
+    --text-clr: black;
+    --accent-clr: rgb(174, 203, 223);
+    --title-clr: rgb(224, 246, 255);
+
+}
+
+* {
+    background-color: var(--base-clr);
+}
+
+/* h1{
+    color: var(--title-clr);
+     font-size: 80px; pixels *
+     
+} */
+
+/* h1{
+    font-size: 5rem;
+     um rem equivale a 16 px 
+} */
+
+/* h1{
+    font-size: 1em;
+    a fonte em ela é relativa, ele equivale ao tamanho da fonte que vc colocou em base, se tiver por exemplo 2rem é o dobro do que foi colocado como base
+} */
+
+/* unidade vh (altura) e vw (largura):*/
+.container-responsivel{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    background-color: rgb(125, 176, 221);
+    min-height: 50vh;
+    min-width: 50vw;
+    font-size: 5vw;
+    margin: 0 auto;
+}

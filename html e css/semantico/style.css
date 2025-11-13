@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+html, body{
+    height: 100%;
+
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(83, 82, 82);
+    color: azure;
+    line-height: 1.6;
+    
+}
+
+body > header{
+    background-color: rgb(173, 173, 173);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.055);
+  
+}
+
+body > header >h3{
+    font-size: 1.4rem;
+}
+
+body> header > nav > ul, body > footer > ul{
+    display: flex;
+    list-style: none;
+    gap: 10px;
+}
+
+.nome{
+    display: flex;
+    justify-content:left;
+    align-items: center;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+a{
+    text-decoration: none;
+    font-weight: 600;
+    color: rgb(11, 54, 92);
+}
+
+body > main {
+    display: 0;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0 2rem;
+    margin-bottom: 2rem;
+}
+
+body > main >section{
+    display: flex;
+    flex-direction: column;
+    text-align: justify;
+}
+
+.sobremim section{
+    margin-top: 2rem;
+}
+
+body > footer{
+    margin-top: auto;
+    background-color: gray;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 2rem;
+
+
+}
+

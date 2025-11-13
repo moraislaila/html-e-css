@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>aula formulario</h1>
+    <p>
+        <label> informe seu nome:</label><br>
+        <input placeholder="digite..." type="text" required="required" name="nome"></input>
+    </p>
+
+    <p>
+        <label> digite sua mensagem:</label><br>
+        <textarea rows="10" cols="70" placeholder="digite sua mensagem..." required="required" name="mensagem">
+mensagem</textarea>
+    </p>
+
+<label for="unidades_do_senai">selecione a sua unidade:</label>
+    <select name="unidades_do_senai">
+        <option selected value="palhoça"> palhoça</option>
+        <option value="são josé">São josé</option>
+        <option value="Florianópolis">Florianópolis</option>
+        <option value="biguaçu">biguaçu</option>
+    </select>
+    <button>escolher</button>
+    <br><br>
+
+    <label for="a">selecione uma opção abaixo: </label>
+    <br>
+    <input type="radio" name="a" value="a">
+    <input type="radio" name="b" value="b">
+    <input type="radio" name="c" value="c">
+<br><br>
+
+<button type="submit">enviar dados do formulario</button>
+</body>
+
+</html>

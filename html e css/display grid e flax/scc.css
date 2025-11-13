@@ -1,0 +1,23 @@
+.grid-container {
+    background-color: rgb(44, 120, 207);
+    border: 5px dotted rgb(122, 145, 207);
+    border-radius: 5px;
+    padding: 1rem;
+}
+
+.item {
+    background-color: rgb(146, 199, 245);
+    border: 3px solid rgb(36, 158, 196);
+    border-radius: 5px;
+    padding: 1rem;
+}
+
+/* display grid */
+.grid-container {
+    height: 35rem;
+    display: grid;
+    grid-template-columns:1fr ; /*ele estende o maximo */
+    grid-template-rows: 1fr 5fr 1fr;
+    column-gap: 2rem;
+
+}
